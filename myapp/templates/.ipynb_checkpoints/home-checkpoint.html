@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebasiq Home</title>
+    <style>
+        /* Basic styling for layout and elements */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        /* Set the page container to flex with column layout */
+        body, html {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Full viewport height */
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff; /* Light blue background */
+        }
+        
+        /* Header section */
+        header {
+            background-color: #003366; /* Dark blue */
+            color: #fff;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            margin: 0;
+        }
+        
+        /* Navigation menu */
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            background-color: #00509e; /* Medium blue */
+        }
+        
+        nav ul li {
+            margin: 0 10px;
+        }
+        
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: block;
+        }
+        
+        nav ul li a:hover {
+            background-color: #007bff; /* Light blue for hover effect */
+            color: #fff;
+        }
+        
+        /* Main content */
+        .content {
+            flex: 1; /* Pushes footer to the bottom */
+            padding: 20px;
+            text-align: center;
+            color: #003366; /* Dark blue text for headings */
+        }
+        
+        .content h2 {
+            color: #003366;
+        }
+        
+        /* Course boxes */
+        .courses {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        
+        .course-box {
+            width: 30%;
+            padding: 20px;
+            background-color: #e6f2ff; /* Light blue for course boxes */
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            color: #003366;
+        }
+        
+        .course-box h3 {
+            margin: 0;
+            color: #00509e;
+        }
+        
+        /* Footer styling */
+        footer {
+            background-color: #003366;
+            color: #fff;
+            text-align: center;
+            padding: 10px 20px;
+        }
+        
+        footer a {
+            color: #00aaff; /* Lighter blue for links */
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header with brand name -->
+    <header>
+        <h1>Ebasiq</h1>
+        <p>Your go-to source for mastering AI, Python, Data Science, and more!</p>
+    </header>
+    
+    <!-- Navigation menu -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Main content area -->
+    <div class="content">
+        <h2>Welcome to Ebasiq</h2>
+        <p>At Ebasiq, we offer courses designed to empower you with practical, hands-on skills in the latest technologies.</p>
+        
+        <!-- Course section with three boxes -->
+        <div class="courses">
+            <div class="course-box">
+                <h3>Python from Basics to Advanced</h3>
+                <p>Master Python programming with our comprehensive course.</p>
+            </div>
+            <div class="course-box">
+                <h3>Machine Learning Essentials</h3>
+                <p>Get a solid foundation in machine learning and its applications.</p>
+            </div>
+            <div class="course-box">
+                <h3>Data Science with Python</h3>
+                <p>Learn how to analyze data and make data-driven decisions.</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sticky footer -->
+    <footer>
+        <p>&copy; 2024 Ebasiq. All rights reserved.</p>
+        <p>Follow us on:
+            <a href="#">LinkedIn</a> |
+            <a href="https://www.instagram.com/ebasiq">Instagram</a> |
+            <a href="https://www.youtube.com/@ebasiq153">YouTube</a>
+        </p>
+    </footer>
+    
+</body>
+</html>
