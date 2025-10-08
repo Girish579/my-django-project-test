@@ -1,0 +1,2 @@
+My Project Notes
+Django Course Project 
